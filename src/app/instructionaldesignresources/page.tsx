@@ -6,7 +6,7 @@ import ScrollReveal from "@/components/ui/ScrollReveal"
 export const metadata: Metadata = generatePageMetadata({
   title: "Instructional Design Resources",
   description:
-    "Free resources for instructional designers — templates, tools, job board, courses, needs analysis app, and more from IDC.",
+    "Free resources for instructional designers — templates, tools, job board, courses, and more from IDC.",
   path: "/instructionaldesignresources",
   ogImage: "/images/woman-desk-create-daily-1.png",
 })
@@ -32,13 +32,6 @@ const resources = [
       "Everything you need to build a strong foundation in instructional design — the ID role, the ADDIE model, needs analysis, learning objectives, and more. Earn a certificate on completion.",
     href: "/instructional-design-course",
     label: "View Course",
-  },
-  {
-    title: "Free Needs Analysis App",
-    description:
-      "Create a complete, industry-standard learning needs analysis in 5–10 minutes. Built for instructional designers and L&D professionals — free on iPhone and iPad.",
-    href: "/needs-analysis-app",
-    label: "Get the App",
   },
   {
     title: "ChatID: Instructional Design AI",

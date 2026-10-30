@@ -15,7 +15,6 @@ const footerLinks = {
   resources: {
     title: "Resources",
     links: [
-      { label: "Needs Analysis Tool", href: "/needs-analysis-app" },
       { label: "ID Jobs", href: "/instructionaldesignjobs" },
       { label: "Top eLearning Tools", href: "/top-rated-elearning-tools" },
       { label: "Top LMS", href: "/top-rated-lms" },

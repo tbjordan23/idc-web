@@ -29,7 +29,6 @@ const navigation = {
       dropdown: [
         { label: "Starter Kit Bundle", href: "/bundles/instructional-design-starter-kit" },
         { label: "ID Templates", href: "/instructionaldesigntemplates" },
-        { label: "Needs Analysis Tool", href: "/needs-analysis-app" },
         { label: "ChatID: ID GPT", href: "/chatid-instructional-design-ai" },
         { label: "Learning Circle Framework", href: "/learning-circle-framework" },
         { label: "Learning Design Canvas", href: "/the-learning-design-canvas" },

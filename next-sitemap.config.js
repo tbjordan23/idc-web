@@ -5,9 +5,9 @@ module.exports = {
   robotsTxtOptions: {
     policies: [
       { userAgent: "*", allow: "/" },
-      { userAgent: "*", disallow: ["/api/", "/auth/"] },
+      { userAgent: "*", disallow: ["/api/", "/auth/", "/needs-analysis-app"] },
     ],
   },
-  // Exclude API routes, auth pages, and Next.js-generated asset routes
-  exclude: ["/api/*", "/auth/*", "/icon.png", "/apple-icon.png"],
+  // Exclude API routes, auth pages, Next.js-generated asset routes, and retired pages
+  exclude: ["/api/*", "/auth/*", "/icon.png", "/apple-icon.png", "/needs-analysis-app"],
 }
