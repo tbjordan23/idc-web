@@ -14,6 +14,16 @@ export const metadata: Metadata = generatePageMetadata({
 
 const allPosts: BlogPost[] = [
   {
+    title: "Beyond the Smile Sheet: How to Prove Your Training Actually Worked",
+    description:
+      "Satisfaction scores and completion rates measure attendance, not impact. Here is how to design for evidence from day one, so you can show what your training actually changed.",
+    href: "/post/beyond-the-smile-sheet",
+    tag: "L&D",
+    tags: ["Instructional Design", "ID Models"],
+    date: "Dec 1, 2026",
+    readTime: "7 min",
+  },
+  {
     title: "Is Instructional Design a Dying Field — or Just Changing?",
     description:
       "The anxiety about AI replacing instructional designers is real — and it deserves a real answer. Not a pep talk. Here's what's actually changing, and what it means for your career.",
