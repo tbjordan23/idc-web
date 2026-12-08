@@ -14,6 +14,16 @@ export const metadata: Metadata = generatePageMetadata({
 
 const allPosts: BlogPost[] = [
   {
+    title: "Learning Design Trends for 2027: From Faster Content to Better Learning",
+    description:
+      "AI made L&D faster in 2026, but faster content isn’t the same as better learning. Six trends for 2027, from AI practice and AI literacy to measuring what people can actually do.",
+    href: "/post/learning-design-trends-for-2027",
+    tag: "AI",
+    tags: ["L&D", "LX Design"],
+    date: "Dec 7, 2026",
+    readTime: "9 min",
+  },
+  {
     title: "Beyond the Smile Sheet: How to Prove Your Training Actually Worked",
     description:
       "Satisfaction scores and completion rates measure attendance, not impact. Here is how to design for evidence from day one, so you can show what your training actually changed.",
