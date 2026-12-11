@@ -4,8 +4,13 @@ module.exports = {
   generateRobotsTxt: true,
   robotsTxtOptions: {
     policies: [
-      { userAgent: "*", allow: "/" },
-      { userAgent: "*", disallow: ["/api/", "/auth/", "/needs-analysis-app"] },
+      // /api/og serves the branded share images used as og:image on most pages.
+      // It stays crawlable so Google and LinkedIn can fetch them; the rest of /api/ stays blocked.
+      {
+        userAgent: "*",
+        allow: ["/", "/api/og"],
+        disallow: ["/api/", "/auth/", "/needs-analysis-app"],
+      },
     ],
   },
   // Exclude API routes, auth pages, Next.js-generated asset routes, and retired pages
