@@ -14,6 +14,16 @@ export const metadata: Metadata = generatePageMetadata({
 
 const allPosts: BlogPost[] = [
   {
+    title: "Is Your eLearning Accessible? What to Do Before the April 2027 Deadline",
+    description:
+      "The ADA web accessibility deadlines moved back a year, but the work didn’t go away. Here is where instructional designers can start, from alt text and captions to building accessibility into the storyboard.",
+    href: "/post/is-your-elearning-accessible",
+    tag: "eLearning",
+    tags: ["Instructional Design", "Higher Education"],
+    date: "Dec 14, 2026",
+    readTime: "7 min",
+  },
+  {
     title: "Learning Design Trends for 2027: From Faster Content to Better Learning",
     description:
       "AI made L&D faster in 2026, but faster content isn’t the same as better learning. Six trends for 2027, from AI practice and AI literacy to measuring what people can actually do.",
