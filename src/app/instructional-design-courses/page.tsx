@@ -17,7 +17,7 @@ const courses = [
   {
     title: "Instructional Design Foundations",
     description:
-      "If you've ever wondered whether you're doing it 'right,' this course is for you. ID Foundations gives you the vocabulary, principles, and hands-on practice to design with real confidence — from day one.",
+      "If you've ever wondered whether you're doing it 'right,' this course is for you. ID Foundations gives you the vocabulary, principles, and hands-on practice to design with real confidence from day one, now updated with how to use AI well at every step.",
     href: "/instructional-design-course",
     image: "/course-id-foundations.png",
     imageAlt: "Student working on instructional design course",
