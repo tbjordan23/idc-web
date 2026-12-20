@@ -123,7 +123,7 @@ const previewSlides: BundlePreviewSlide[] = [
   },
   {
     src: "/course-screenshots/foundations/knowledge-check.png",
-    alt: "Knowledge Check quiz showing a multi-select question with checkboxes",
+    alt: "Chapter practice quiz showing a learning theory question with answer choices",
     caption: "ID Foundations: lesson quizzes give you immediate feedback so you know exactly where you stand",
     url: "instructionaldesigncentral.com/instructional-design-course",
   },
@@ -153,7 +153,7 @@ const previewSlides: BundlePreviewSlide[] = [
   },
   {
     src: "/course-screenshots/foundations/activity-slide.png",
-    alt: "Course activity slide showing a visual scenario",
+    alt: "Lesson slide on the role of the subject matter expert",
     caption: "ID Foundations: visual activities and scenarios throughout keep the experience engaging",
     url: "instructionaldesigncentral.com/instructional-design-course",
   },

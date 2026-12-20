@@ -54,7 +54,7 @@ const foundationsScreenshots: CourseScreenshot[] = [
   },
   {
     src: "/course-screenshots/foundations/knowledge-check.png",
-    alt: "Knowledge Check quiz showing a multi-select question with checkboxes",
+    alt: "Chapter practice quiz showing a learning theory question with answer choices",
     caption: "Lesson quizzes give you immediate feedback so you know exactly where you stand",
   },
   {
@@ -84,7 +84,7 @@ const foundationsScreenshots: CourseScreenshot[] = [
   },
   {
     src: "/course-screenshots/foundations/activity-slide.png",
-    alt: "Course activity slide showing a visual scenario",
+    alt: "Lesson slide on the role of the subject matter expert",
     caption: "Visual activities and scenarios throughout keep the experience engaging",
   },
   {
