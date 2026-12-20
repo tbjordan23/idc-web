@@ -143,7 +143,9 @@ export default function IDModelsPage() {
         commonly used in this phase. Prototypes and pilot versions are typically reviewed and
         revised before full-scale production. For example, a developer might build a clickable
         prototype of an eLearning module, gather feedback from a small group of target learners,
-        and then refine the interactions before publishing the final version to an LMS.
+        and then refine the interactions before publishing the final version to an LMS. Today, many
+        designers also use AI tools to draft scripts, generate images, and produce narration, then
+        review everything for accuracy before it reaches learners.
       </p>
 
       <h3 className="mt-8 text-lg font-bold text-copy">Implementation</h3>

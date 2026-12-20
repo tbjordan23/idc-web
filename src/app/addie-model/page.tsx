@@ -40,6 +40,14 @@ const faqSchema = {
         text: "The ADDIE Model is important because it provides a structured, repeatable process for designing effective learning experiences. It helps instructional designers systematically address learner needs, align training with business goals, and ensure quality through ongoing evaluation. It is recognized as the gold standard framework in the instructional design field.",
       },
     },
+    {
+      "@type": "Question",
+      name: "How is AI changing the ADDIE Model?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "AI speeds up the work inside each phase of the ADDIE Model, from summarizing analysis data to drafting content and analyzing learner feedback. The five phases still guide what to do and when, and the instructional designer stays responsible for accuracy, learner needs, and results.",
+      },
+    },
   ],
 }
 
@@ -195,6 +203,24 @@ export default function ADDIEModelPage() {
             </ScrollReveal>
           ))}
         </div>
+
+        {/* ADDIE and AI */}
+        <ScrollReveal>
+        <h2 className="mt-12 text-xl font-extrabold tracking-tight text-heading">
+          ADDIE and AI
+        </h2>
+        </ScrollReveal>
+        <ScrollReveal delay={1}>
+        <p>
+          AI hasn&rsquo;t replaced ADDIE, but it has changed how fast you can move through it.
+          Designers now use AI to summarize survey data in Analysis, draft objectives and outlines
+          in Design, produce scripts, images, and narration in Development, write launch messages in
+          Implementation, and sort learner feedback into themes in Evaluation. What AI can&rsquo;t do
+          is decide which problem is worth solving or whether the learning actually worked. ADDIE
+          keeps that judgment at the center, which is why the framework matters even more as the
+          tools get faster.
+        </p>
+        </ScrollReveal>
 
         {/* ADDIE in practice */}
         <ScrollReveal>
