@@ -330,6 +330,31 @@ export default function ADDIECourse() {
         </ScrollReveal>
       </section>
 
+      {/* AI callout */}
+      <section className="mx-auto max-w-4xl px-4 pb-16 sm:px-6 lg:px-8">
+        <ScrollReveal>
+          <div className="rounded-card border border-edge bg-surface-2 p-8 shadow-card">
+            <p className="text-xs font-bold uppercase tracking-widest text-accent">Built for an AI-Driven World</p>
+            <h2
+              className="mt-2 font-extrabold tracking-tight text-heading"
+              style={{ fontSize: "clamp(20px,2.6vw,28px)", letterSpacing: "-0.04rem" }}
+            >
+              Use ADDIE the Way the Work Gets Done Today
+            </h2>
+            <div className="mt-2 h-0.5 w-8 rounded bg-accent" />
+            <p className="mt-4 text-base font-medium leading-relaxed text-copy-muted">
+              AI can speed up every phase of ADDIE, but it still takes a designer to decide what learners need and whether the learning worked. Each lesson shows you how to bring AI into that phase while your judgment stays in charge. For example, you&rsquo;ll explore how to:
+            </p>
+            <ul className="mt-4 space-y-2 text-base font-medium leading-relaxed text-copy-muted">
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Summarize surveys and interview notes during analysis, then confirm the real performance gap with people.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Draft objectives and prototypes faster, then check that every objective is measurable.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Review everything AI creates for accuracy and usage rights before it reaches learners.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Draft launch messages and sort learner feedback into themes, while keeping learner data private.</li>
+            </ul>
+          </div>
+        </ScrollReveal>
+      </section>
+
       {/* Course Features */}
       <section className="border-t border-edge bg-surface py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
