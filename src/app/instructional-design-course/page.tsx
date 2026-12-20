@@ -8,7 +8,7 @@ import CourseScreenshotCarousel, { type CourseScreenshot } from "@/components/ui
 export const metadata: Metadata = generatePageMetadata({
   title: "Instructional Design Foundations Course and Certification",
   description:
-    "Learn instructional design with this beginner-friendly course, updated for AI. Covers core principles, models, tools, and how to use AI well — ideal for career changers and new IDs.",
+    "Learn instructional design with this beginner-friendly course. Covers core principles, models, and best practices — ideal for career changers and new IDs.",
   path: "/instructional-design-course",
   ogImage: "/course-id-foundations.png",
 })
@@ -22,7 +22,7 @@ const faqSchema = {
       name: "What is the Instructional Design Foundations course?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Instructional Design Foundations is a beginner-friendly online course offered by Instructional Design Central that teaches the core principles, language, and practices of instructional design. It is designed for aspiring instructional designers, transitioning teachers, and curriculum designers who want to build a strong foundation and start creating effective learning experiences. The course is updated for AI, so every chapter shows where AI helps and where your judgment still leads.",
+        text: "Instructional Design Foundations is a beginner-friendly online course offered by Instructional Design Central that teaches the core principles, language, and practices of instructional design. It is designed for aspiring instructional designers, transitioning teachers, and curriculum designers who want to build a strong foundation and start creating effective learning experiences.",
       },
     },
     {
@@ -103,7 +103,7 @@ const courseFeatures = [
   {
     title: "11 Lessons",
     description:
-      "Four chapters, 11 lessons — and something to engage with in every single one. Videos, activities, quizzes, reflections, and downloads, all refreshed for how instructional design works today, AI included. You'll never just stare at a wall of text.",
+      "Four chapters, 11 lessons — and something to engage with in every single one. Videos, activities, quizzes, reflections, and downloads. You'll never just stare at a wall of text.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
@@ -234,7 +234,7 @@ const chapters = [
     number: "01",
     title: "Instructional Design Overview",
     lessons: [
-      "Identify definitions of instructional design and the various roles of an instructional designer, including how AI is reshaping the role.",
+      "Identify definitions of instructional design and the various roles of an instructional designer.",
       "Describe the various jobs, requirements, and career paths for instructional designers.",
       "Identify the history of instructional design and how it impacts the field today.",
     ],
@@ -243,7 +243,7 @@ const chapters = [
     number: "02",
     title: "Learning Theory and Principles",
     lessons: [
-      "Recognize how learning theory impacts current instructional design practices, from classic methods to AI tutors and practice tools.",
+      "Recognize how learning theory impacts current instructional design practices.",
       "Recognize five key learning principles that influence instructional design methods.",
       "Apply the core principles and assumptions of adult learning.",
     ],
@@ -252,41 +252,18 @@ const chapters = [
     number: "03",
     title: "Applying Instructional Design",
     lessons: [
-      "Use instructional design models to create effective learning products, and see where AI fits in each phase.",
+      "Use instructional design models to create effective learning products.",
       "Create core artifacts as a part of the instructional design process.",
-      "Work with Subject Matter Experts to gather, organize, and deliver learning products, using AI to make SME time more productive.",
+      "Work with Subject Matter Experts to gather, organize, and deliver learning products.",
     ],
   },
   {
     number: "04",
     title: "Instructional Design Tools",
     lessons: [
-      "Select the right tools, including AI-powered tools, to deliver the right learning product to your learners.",
-      "Determine how to appropriately use media, including AI-generated media, to achieve learning outcomes.",
+      "Select the right tools to deliver the right learning product to your learners.",
+      "Determine how to appropriately use media to achieve learning outcomes.",
     ],
-  },
-]
-
-const aiUpdates = [
-  {
-    chapter: "Chapter 1",
-    title: "The designer\u2019s role in the age of AI",
-    description: "What AI can draft for you, what still needs your judgment, and the AI skills employers now look for.",
-  },
-  {
-    chapter: "Chapter 2",
-    title: "Learning theory meets AI",
-    description: "How behaviorism, cognitivism, constructivism, Merrill\u2019s principles, and adult learning apply to AI tutors and practice tools.",
-  },
-  {
-    chapter: "Chapter 3",
-    title: "AI across the ADDIE phases",
-    description: "Where AI speeds up analysis, design, development, implementation, and evaluation, plus how to use it with your SMEs.",
-  },
-  {
-    chapter: "Chapter 4",
-    title: "AI in your toolset",
-    description: "AI assistants and AI features in authoring, media, and delivery tools, and how to use AI-generated media well.",
   },
 ]
 
@@ -316,39 +293,34 @@ export default function IDFoundationsCourse() {
       <section className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
         <ScrollReveal>
           <p className="text-base font-medium leading-relaxed text-copy-muted">
-            Whether you&rsquo;re brand new to instructional design or looking to fill in the gaps, this course gives you a real foundation — the kind that changes how you approach every project. Over 11 engaging lessons, you&rsquo;ll learn how to apply core ID principles in real-world scenarios, not just theory. You&rsquo;ll walk away knowing how to design learning that genuinely works for your learners, with access to premium templates that speed up your workflow and make your work look polished from day one. And because AI is changing how learning gets built, every chapter now shows you how to use AI well: where it speeds up your work, and where your judgment as a designer still matters most. If you&rsquo;ve been doing this by instinct and wondering if there&rsquo;s a better way — there is, and this is it.
+            Whether you&rsquo;re brand new to instructional design or looking to fill in the gaps, this course gives you a real foundation — the kind that changes how you approach every project. Over 11 engaging lessons, you&rsquo;ll learn how to apply core ID principles in real-world scenarios, not just theory. You&rsquo;ll walk away knowing how to design learning that genuinely works for your learners, with access to premium templates that speed up your workflow and make your work look polished from day one. If you&rsquo;ve been doing this by instinct and wondering if there&rsquo;s a better way — there is, and this is it.
           </p>
         </ScrollReveal>
       </section>
 
-      {/* Updated for AI */}
-      <section className="border-t border-edge py-16">
-        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
-            <p className="text-xs font-bold uppercase tracking-widest text-accent">Updated for AI</p>
+      {/* AI callout */}
+      <section className="mx-auto max-w-4xl px-4 pb-16 sm:px-6 lg:px-8">
+        <ScrollReveal>
+          <div className="rounded-card border border-edge bg-surface-2 p-8 shadow-card">
+            <p className="text-xs font-bold uppercase tracking-widest text-accent">Built for an AI-Driven World</p>
             <h2
               className="mt-2 font-extrabold tracking-tight text-heading"
-              style={{ fontSize: "clamp(22px,3vw,34px)", letterSpacing: "-0.05rem" }}
+              style={{ fontSize: "clamp(20px,2.6vw,28px)", letterSpacing: "-0.04rem" }}
             >
-              Learn Instructional Design for How the Work Gets Done Today
+              Apply Instructional Design the Way the Work Gets Done Today
             </h2>
-            <p className="mt-3 text-base font-medium leading-relaxed text-copy-muted">
-              AI can now draft objectives, outlines, quiz questions, and images in seconds. This course shows you how to use it well in every chapter, so you can work faster while you focus on what great designers do best: solving the right problem and creating learning that helps people grow.
+            <div className="mt-2 h-0.5 w-8 rounded bg-accent" />
+            <p className="mt-4 text-base font-medium leading-relaxed text-copy-muted">
+              AI can draft in seconds, but it still takes a designer to know what learners need. Alongside the fundamentals, you&rsquo;ll see how to bring AI into real ID work while your judgment stays in charge. For example, you&rsquo;ll explore how to:
             </p>
-          </ScrollReveal>
-          <div className="mt-8 grid gap-5 sm:grid-cols-2">
-            {aiUpdates.map((item, i) => (
-              <ScrollReveal key={item.chapter} delay={(i % 2 + 1) as 1 | 2} className="h-full">
-                <div className="h-full rounded-card border border-edge bg-surface-2 p-6 shadow-card">
-                  <p className="text-xs font-bold uppercase tracking-widest text-accent">{item.chapter}</p>
-                  <h3 className="mt-2 text-base font-extrabold tracking-tight text-heading">{item.title}</h3>
-                  <div className="mt-1.5 h-0.5 w-6 rounded bg-accent" />
-                  <p className="mt-3 text-sm font-medium leading-relaxed text-copy-muted">{item.description}</p>
-                </div>
-              </ScrollReveal>
-            ))}
+            <ul className="mt-4 space-y-2 text-base font-medium leading-relaxed text-copy-muted">
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Use AI to summarize interviews and surveys during analysis, then confirm the real performance gap with people.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Draft objectives, outlines, and quiz questions faster, then check them for accuracy.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Make the most of your SME&rsquo;s time by preparing questions and summaries with AI.</li>
+              <li className="flex gap-3"><span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />Choose AI-powered authoring and media tools, and use AI-generated images well.</li>
+            </ul>
           </div>
-        </div>
+        </ScrollReveal>
       </section>
 
       {/* Course Features */}
