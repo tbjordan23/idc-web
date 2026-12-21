@@ -31,6 +31,14 @@ for (const k of ['logo', 'composerIcon']) check(existsSync(join(src, i[k])), `${
 check(manifest.mcpServers === './.mcp.json', 'plugin.json must point mcpServers to ./.mcp.json')
 const mcpServers = Object.values(JSON.parse(readFileSync(join(src, '.mcp.json'), 'utf8')).mcpServers ?? {})
 check(mcpServers.length > 0, '.mcp.json declares no servers')
+const review = manifest.extensions?.['com.openai']?.review
+check(review?.test_cases?.positive?.length === 5, 'review needs exactly 5 positive test cases')
+check(review?.test_cases?.negative?.length === 3, 'review needs exactly 3 negative test cases')
+check(
+  (review?.test_cases?.positive ?? []).every((c) => c.description && c.prompt && c.tools_triggered && c.expected_behavior),
+  'positive test cases need description, prompt, tools_triggered, expected_behavior',
+)
+if (!review?.demo_recording_url) console.warn('Warning: review.demo_recording_url is not set yet (required before submitting for review).')
 check(
   mcpServers.every((s) => s.extensions?.['com.openai']?.auth?.type),
   'each MCP server needs extensions.com.openai.auth.type',
