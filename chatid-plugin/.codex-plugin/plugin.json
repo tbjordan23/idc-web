@@ -1,7 +1,7 @@
 {
   "name": "idc-chatid",
   "version": "1.0.0",
-  "description": "ChatID by Instructional Design Central (IDC) is a free instructional design assistant. It drafts needs analyses, learning objectives, design documents, storyboards, project plans, and evaluation plans, and gives expert guidance grounded in ADDIE, SAM, Bloom's Taxonomy, Gagné, Merrill, Kirkpatrick, learning theory, accessibility, and IDC's own frameworks.",
+  "description": "ChatID by Instructional Design Central (IDC) is a free instructional design assistant. It drafts needs analyses, learning objectives, design documents, storyboards, project plans, and evaluation plans, and gives expert guidance grounded in ADDIE, SAM, Bloom's Taxonomy, Gagn\u00e9, Merrill, Kirkpatrick, learning theory, accessibility, and IDC's own frameworks.",
   "author": {
     "name": "Instructional Design Central",
     "url": "https://www.instructionaldesigncentral.com"
@@ -23,10 +23,11 @@
     "course design"
   ],
   "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "ChatID by IDC",
     "shortDescription": "Instructional design copilot",
-    "longDescription": "ChatID is the free instructional design assistant from Instructional Design Central (IDC), the professional community and resource hub for instructional designers since 2011.\n\nUse ChatID to draft the documents you build every week: needs analyses, measurable learning objectives, instructional design documents, course outlines, storyboards, learner personas, job aids, project and training plans, and evaluation plans. Every draft follows IDC's professional templates and proven industry models, including ADDIE, SAM, Bloom's Taxonomy, Gagné's Nine Events, Merrill's First Principles, Action Mapping, and Kirkpatrick's Four Levels, plus IDC's Learning Circle Framework and Learning Design Canvas.\n\nChatID also works as an expert thought partner. Ask how to handle a difficult SME, whether training is even the right solution, how to make a course accessible, how to use AI responsibly across ADDIE, or how to break into the field.\n\nBuilt for instructional designers, L&D professionals, teachers moving into instructional design, and subject matter experts who build training.",
+    "longDescription": "ChatID is the free instructional design assistant from Instructional Design Central (IDC), the professional community and resource hub for instructional designers since 2011.\n\nUse ChatID to draft the documents you build every week: needs analyses, measurable learning objectives, instructional design documents, course outlines, storyboards, learner personas, job aids, project and training plans, and evaluation plans. Every draft follows IDC's professional templates and proven industry models, including ADDIE, SAM, Bloom's Taxonomy, Gagn\u00e9's Nine Events, Merrill's First Principles, Action Mapping, and Kirkpatrick's Four Levels, plus IDC's Learning Circle Framework and Learning Design Canvas.\n\nChatID also works as an expert thought partner. Ask how to handle a difficult SME, whether training is even the right solution, how to make a course accessible, how to use AI responsibly across ADDIE, or how to break into the field.\n\nBuilt for instructional designers, L&D professionals, teachers moving into instructional design, and subject matter experts who build training.",
     "developerName": "Instructional Design Central",
     "category": "Education & Research",
     "capabilities": [

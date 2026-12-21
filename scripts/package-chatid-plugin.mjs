@@ -28,6 +28,13 @@ for (const k of ['websiteURL', 'supportURL', 'privacyPolicyURL', 'termsOfService
   check(i[k]?.startsWith('https://'), `${k} must be https`)
 }
 for (const k of ['logo', 'composerIcon']) check(existsSync(join(src, i[k])), `${k} file missing`)
+check(manifest.mcpServers === './.mcp.json', 'plugin.json must point mcpServers to ./.mcp.json')
+const mcpServers = Object.values(JSON.parse(readFileSync(join(src, '.mcp.json'), 'utf8')).mcpServers ?? {})
+check(mcpServers.length > 0, '.mcp.json declares no servers')
+check(
+  mcpServers.every((s) => s.extensions?.['com.openai']?.auth?.type),
+  'each MCP server needs extensions.com.openai.auth.type',
+)
 if (errors.length) {
   console.error('Manifest problems:\n- ' + errors.join('\n- '))
   process.exit(1)

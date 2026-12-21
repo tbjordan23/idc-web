@@ -2,7 +2,14 @@
   "mcpServers": {
     "idc-chatid": {
       "type": "http",
-      "url": "https://www.instructionaldesigncentral.com/api/mcp"
+      "url": "https://www.instructionaldesigncentral.com/api/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "none"
+          }
+        }
+      }
     }
   }
 }
