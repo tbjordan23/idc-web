@@ -4,6 +4,11 @@ const nextConfig = {
   images: {
     remotePatterns: [],
   },
+  async rewrites() {
+    return [
+      { source: '/.well-known/openai-apps-challenge', destination: '/api/openai-apps-challenge' },
+    ]
+  },
   async redirects() {
     return [
       {

@@ -42,7 +42,7 @@ const addieScreenshots: CourseScreenshot[] = [
   {
     src: "/course-screenshots/addie/AI-ChatID.png",
     alt: "ChatID AI agent interface with prompts for creating instructional design artifacts",
-    caption: "ChatID — IDC's built-in AI agent — is included to help you generate real design artifacts as you work through each phase",
+    caption: "ChatID, IDC's free AI plugin for ChatGPT, helps you generate real design artifacts as you work through each phase",
   },
   {
     src: "/course-screenshots/addie/engaging-interactions.png",

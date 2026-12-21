@@ -215,7 +215,7 @@ const previewSlides: BundlePreviewSlide[] = [
   {
     src: "/course-screenshots/addie/AI-ChatID.png",
     alt: "ChatID AI agent interface with prompts for creating instructional design artifacts",
-    caption: "ADDIE Model: ChatID, IDC's built-in AI agent, helps you generate real design artifacts as you work through each phase",
+    caption: "ADDIE Model: ChatID, IDC's free AI plugin for ChatGPT, helps you generate real design artifacts as you work through each phase",
     url: "instructionaldesigncentral.com/addie-model-course",
   },
   {

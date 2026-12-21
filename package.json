@@ -8,7 +8,10 @@
     "start": "next start",
     "lint": "next lint",
     "format": "prettier --write .",
-    "postbuild": "next-sitemap"
+    "postbuild": "next-sitemap",
+    "prebuild": "node scripts/build-chatid-knowledge.mjs",
+    "chatid:knowledge": "node scripts/build-chatid-knowledge.mjs",
+    "chatid:package": "node scripts/package-chatid-plugin.mjs"
   },
   "dependencies": {
     "@prisma/client": "^5.22.0",

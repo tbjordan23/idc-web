@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "idc-chatid": {
+      "type": "http",
+      "url": "https://www.instructionaldesigncentral.com/api/mcp"
+    }
+  }
+}

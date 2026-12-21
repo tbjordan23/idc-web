@@ -1,0 +1,50 @@
+{
+  "name": "idc-chatid",
+  "version": "1.0.0",
+  "description": "ChatID by Instructional Design Central (IDC) is a free instructional design assistant. It drafts needs analyses, learning objectives, design documents, storyboards, project plans, and evaluation plans, and gives expert guidance grounded in ADDIE, SAM, Bloom's Taxonomy, Gagné, Merrill, Kirkpatrick, learning theory, accessibility, and IDC's own frameworks.",
+  "author": {
+    "name": "Instructional Design Central",
+    "url": "https://www.instructionaldesigncentral.com"
+  },
+  "homepage": "https://www.instructionaldesigncentral.com/chatid-instructional-design-ai",
+  "license": "Proprietary",
+  "keywords": [
+    "instructional design",
+    "learning design",
+    "eLearning",
+    "training",
+    "L&D",
+    "ADDIE",
+    "Bloom's Taxonomy",
+    "learning objectives",
+    "needs analysis",
+    "storyboard",
+    "Kirkpatrick",
+    "course design"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ChatID by IDC",
+    "shortDescription": "Instructional design copilot",
+    "longDescription": "ChatID is the free instructional design assistant from Instructional Design Central (IDC), the professional community and resource hub for instructional designers since 2011.\n\nUse ChatID to draft the documents you build every week: needs analyses, measurable learning objectives, instructional design documents, course outlines, storyboards, learner personas, job aids, project and training plans, and evaluation plans. Every draft follows IDC's professional templates and proven industry models, including ADDIE, SAM, Bloom's Taxonomy, Gagné's Nine Events, Merrill's First Principles, Action Mapping, and Kirkpatrick's Four Levels, plus IDC's Learning Circle Framework and Learning Design Canvas.\n\nChatID also works as an expert thought partner. Ask how to handle a difficult SME, whether training is even the right solution, how to make a course accessible, how to use AI responsibly across ADDIE, or how to break into the field.\n\nBuilt for instructional designers, L&D professionals, teachers moving into instructional design, and subject matter experts who build training.",
+    "developerName": "Instructional Design Central",
+    "category": "Education & Research",
+    "capabilities": [
+      "Draft needs analyses, learning objectives, design documents, storyboards, and project and evaluation plans.",
+      "Look up IDC instructional design frameworks, templates, and guides.",
+      "Give expert guidance on ID models, learning theory, accessibility, AI in ID, and ID careers."
+    ],
+    "websiteURL": "https://www.instructionaldesigncentral.com/chatid-instructional-design-ai",
+    "supportURL": "https://www.instructionaldesigncentral.com/contactinstructionaldesigncentral",
+    "privacyPolicyURL": "https://www.instructionaldesigncentral.com/chatid-privacy-policy",
+    "termsOfServiceURL": "https://www.instructionaldesigncentral.com/chatid-terms-of-use",
+    "defaultPrompt": [
+      "Create a needs analysis for new-manager training at a 200-person company.",
+      "Write measurable learning objectives for a cybersecurity awareness course.",
+      "Build a Kirkpatrick evaluation plan for our customer service training."
+    ],
+    "brandColor": "#F26522",
+    "composerIcon": "./assets/composer-icon.png",
+    "logo": "./assets/logo.png"
+  }
+}

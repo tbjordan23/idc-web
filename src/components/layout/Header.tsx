@@ -30,7 +30,7 @@ const navigation = {
       dropdown: [
         { label: "Starter Kit Bundle", href: "/bundles/instructional-design-starter-kit" },
         { label: "ID Templates", href: "/instructionaldesigntemplates" },
-        { label: "ChatID: ID GPT", href: "/chatid-instructional-design-ai" },
+        { label: "ChatID: AI Plugin", href: "/chatid-instructional-design-ai" },
         { label: "Learning Circle Framework", href: "/learning-circle-framework" },
         { label: "Learning Design Canvas", href: "/the-learning-design-canvas" },
         { label: "AI and ID Whitepaper", href: "/ai-instructional-design-whitepaper" },

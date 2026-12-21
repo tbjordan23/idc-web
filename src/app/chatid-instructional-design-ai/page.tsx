@@ -5,16 +5,15 @@ import { generatePageMetadata } from "@/lib/metadata"
 import Hero from "@/components/ui/Hero"
 import ScrollReveal from "@/components/ui/ScrollReveal"
 import WhitepaperBanner from "@/components/ui/WhitepaperBanner"
+import { CHATID_URL } from "@/lib/chatid/links"
 
 export const metadata: Metadata = generatePageMetadata({
   title: "ChatID: Instructional Design AI",
   description:
-    "ChatID is the top-rated instructional design GPT in ChatGPT — and it's free. Generate needs analyses, learning objectives, and project plans in minutes.",
+    "ChatID by IDC is a free instructional design plugin for ChatGPT. Draft needs analyses, learning objectives, design documents, and evaluation plans in minutes.",
   path: "/chatid-instructional-design-ai",
   ogImage: "/images/young-man-laptop-ai-1.png",
 })
-
-const CHATID_URL = "https://chatgpt.com/g/g-0RwjMVNPf-chatid"
 
 const artifacts = [
   {
@@ -80,23 +79,26 @@ const frameworks = [
   { name: "Gagné's Nine Events", desc: "Evidence-based instructional sequence for effective learning" },
   { name: "Kirkpatrick Model", desc: "Evaluation framework from learner reaction to business results" },
   { name: "SAM Model", desc: "Agile, iterative alternative to sequential ID workflows" },
+  { name: "Merrill's First Principles", desc: "Problem-centered instruction that sticks" },
+  { name: "Action Mapping", desc: "Training focused on what people do, not just what they know" },
+  { name: "IDC Learning Circle™ & Canvas™", desc: "IDC's own frameworks for planning and launching learning" },
 ]
 
 const steps = [
   {
     number: "01",
     title: "Create a Free ChatGPT Account",
-    description: "ChatID lives inside ChatGPT — you'll need a free ChatGPT account to access it. Both ChatGPT and ChatID are completely free. Sign up at chatgpt.com if you don't have one yet.",
+    description: "ChatID is a plugin for ChatGPT, so you'll need a ChatGPT account. A free account works, and ChatID is free too. Sign up at chatgpt.com if you don't have one yet.",
   },
   {
     number: "02",
-    title: "Open ChatID",
-    description: "Once you're logged in, click the link on this page to open ChatID directly — the top-rated instructional design GPT, built by IDC.",
+    title: "Add ChatID by IDC",
+    description: "Click the button on this page, or open Plugins in ChatGPT and search for \"ChatID by IDC.\" Add it once and it's ready whenever you need it.",
   },
   {
     number: "03",
     title: "Ask and Get Your Artifact",
-    description: "Type your request or pick from ChatID's built-in prompts. Needs analysis, learning objectives, design doc — ChatID generates a polished, industry-standard artifact in seconds.",
+    description: "Describe your project or pick a starter prompt. Needs analysis, learning objectives, design doc: ChatID drafts a polished, industry-standard artifact you can refine.",
   },
 ]
 
@@ -104,10 +106,10 @@ export default function ChatIDPage() {
   return (
     <>
       <Hero
-        eyebrow="Top Instructional Design GPT"
+        eyebrow="Free ChatGPT Plugin from IDC"
         title="ChatID: Your AI Copilot for Instructional Design"
-        subtitle="Generate needs analyses, learning objectives, design documents, and more — in minutes, not days. Completely free. Built for instructional designers by IDC."
-        cta={{ label: "Try ChatID Free", href: CHATID_URL, target: "_blank" }}
+        subtitle="Draft needs analyses, learning objectives, design documents, and more, in minutes instead of days. Free to use in ChatGPT. Built for instructional designers by IDC."
+        cta={{ label: "Add ChatID Free", href: CHATID_URL, target: "_blank" }}
       />
 
       {/* ── What is ChatID ──────────────────────────────────────────────────── */}
@@ -123,16 +125,16 @@ export default function ChatIDPage() {
         <ScrollReveal delay={1}>
           <div className="mt-6 space-y-4 text-base font-medium leading-relaxed text-copy-muted">
             <p>
-              ChatID is the #1 instructional design GPT in the ChatGPT marketplace — and it&rsquo;s
-              completely free. Built specifically for people like you, whether you&rsquo;re a seasoned
+              ChatID by IDC is a free instructional design plugin for ChatGPT, from the team behind
+              Instructional Design Central. Built specifically for people like you, whether you&rsquo;re a seasoned
               ID professional looking to move faster or someone newer to the field who needs a
               knowledgeable thought partner, ChatID meets you where you are.
             </p>
             <p>
               Ask it to run a needs analysis. Have it write your learning objectives. Hand it your
               project brief and watch it build out a full design document. ChatID doesn&rsquo;t just
-              spit out generic text — it thinks in the language of instructional design, grounded in the
-              frameworks and models that actually shape effective learning.
+              spit out generic text. It works from IDC&rsquo;s professional templates and the frameworks
+              and models that actually shape effective learning.
             </p>
             <p>
               The result: work that used to take hours gets done in minutes, with the quality and
@@ -145,7 +147,7 @@ export default function ChatIDPage() {
           <Link href={CHATID_URL} target="_blank" rel="noopener noreferrer" className="mt-10 block overflow-hidden rounded-card border border-edge shadow-card transition-opacity hover:opacity-90">
             <Image
               src="/chat-id-2.png"
-              alt="ChatID GPT interface — click to open ChatID in ChatGPT"
+              alt="ChatID by IDC in ChatGPT — click to add ChatID"
               width={2384}
               height={1920}
               className="w-full"
@@ -178,7 +180,7 @@ export default function ChatIDPage() {
                 <svg className="h-4 w-4 text-white/80" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
-                Try ChatID Free
+                Add ChatID Free
               </Link>
             </div>
           </ScrollReveal>
@@ -224,13 +226,13 @@ export default function ChatIDPage() {
           <ScrollReveal>
             <p className="text-xs font-bold uppercase tracking-widest text-accent">Built on Proven ID Science</p>
             <h2 className="mt-3 text-2xl font-extrabold tracking-tight text-heading sm:text-3xl">
-              Trained on the frameworks that define the field
+              Grounded in the frameworks that define the field
             </h2>
             <div className="mt-2 h-0.5 w-10 rounded bg-accent" />
             <p className="mt-4 text-base font-medium leading-relaxed text-copy-muted">
-              ChatID isn&rsquo;t a generic AI that happens to answer ID questions. It&rsquo;s been
-              carefully trained on the models and theories that instructional designers actually use —
-              so its output reflects how the field thinks, not just how Google talks about it.
+              ChatID isn&rsquo;t a generic AI that happens to answer ID questions. It draws on IDC&rsquo;s
+              library of models, theories, and templates that instructional designers actually use,
+              so its output reflects how the field thinks, not just how the internet talks about it.
             </p>
           </ScrollReveal>
 
@@ -300,8 +302,8 @@ export default function ChatIDPage() {
             </h2>
             <div className="mx-auto mt-2 h-0.5 w-10 rounded bg-accent" />
             <p className="mx-auto mt-5 max-w-xl text-base font-medium leading-relaxed text-copy-muted">
-              ChatID is completely free — and so is the ChatGPT account you need to use it.
-              No paid subscription, no credit card, no catch. Open it, describe what you&rsquo;re
+              ChatID is completely free, and it works with a free ChatGPT account.
+              No paid subscription, no credit card, no catch. Add it, describe what you&rsquo;re
               working on, and get a professional-quality artifact back in under a minute.
               No setup. No learning curve. Just results.
             </p>
@@ -315,7 +317,7 @@ export default function ChatIDPage() {
                 <svg className="h-4 w-4 text-white/80 animate-nudge-right" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                   <path strokeLinecap="round" strokeLinejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
                 </svg>
-                Open ChatID in ChatGPT
+                Add ChatID to ChatGPT
               </Link>
             </div>
           </ScrollReveal>

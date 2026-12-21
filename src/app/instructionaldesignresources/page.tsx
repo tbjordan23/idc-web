@@ -36,7 +36,7 @@ const resources = [
   {
     title: "ChatID: Instructional Design AI",
     description:
-      "A specialized AI assistant trained on instructional design concepts, frameworks, and best practices. Get instant answers, content drafts, and design guidance — built for IDs.",
+      "A free ChatGPT plugin from IDC, grounded in instructional design frameworks, templates, and best practices. Get instant answers, content drafts, and design guidance, built for IDs.",
     href: "/chatid-instructional-design-ai",
     label: "Try ChatID",
   },

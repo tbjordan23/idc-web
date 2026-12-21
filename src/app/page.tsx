@@ -57,9 +57,9 @@ const featuredResources = [
     cta: "Read more",
   },
   {
-    title: "ChatID: Instructional Design GPT",
+    title: "ChatID: Instructional Design AI",
     description:
-      "An AI assistant that actually understands instructional design — built to help you think, write, and design better.",
+      "A free ChatGPT plugin from IDC that actually understands instructional design, built to help you think, write, and design better.",
     href: "/chatid-instructional-design-ai",
     tag: "AI Tool",
     cta: "Start a conversation",

@@ -71,7 +71,7 @@ idc-web/
 │   │   │
 │   │   ├── instructionaldesigntemplates/   # Templates resource
 │   │   ├── needs-analysis-app/             # Needs Analysis Tool
-│   │   ├── chatid-instructional-design-ai/ # ChatID GPT
+│   │   ├── chatid-instructional-design-ai/ # ChatID plugin page (plugin source: chatid-plugin/)
 │   │   ├── learning-circle-framework/      # Learning Circle
 │   │   ├── the-learning-design-canvas/     # Design Canvas
 │   │   ├── top-rated-elearning-tools/      # Tool reviews
@@ -146,3 +146,15 @@ Push to GitHub → Railway autodeploys. See README for Railway setup steps.
 - Generic motivational language ("take your career to the next level")
 - Cold, credentials-first framing without context for why it matters to the reader
 - Passive, distant voice — write in second person ("you") whenever natural
+
+---
+
+## ChatID plugin
+
+- `chatid-plugin/` holds the ChatID by IDC ChatGPT plugin: `.codex-plugin/plugin.json`, `.mcp.json`, `skills/`, `assets/`.
+- `chatid-plugin/knowledge/**/*.md` is the single source of ChatID knowledge. `npm run build` regenerates
+  `src/lib/chatid/knowledge.generated.ts` (prebuild), which the MCP tool server at `/api/mcp` serves.
+- `npm run chatid:package` validates the manifest and builds `dist/idc-chatid-<version>.zip` for upload at
+  https://platform.openai.com/plugins. Bump `version` in plugin.json for every re-upload.
+- `/.well-known/openai-apps-challenge` serves the `OPENAI_APPS_CHALLENGE` env var for OpenAI domain verification.
+- All site links to ChatID come from `src/lib/chatid/links.ts`.
