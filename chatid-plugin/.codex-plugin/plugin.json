@@ -86,16 +86,16 @@
           ],
           "negative": [
             {
-              "description": "Off-topic request: ChatID should not call its tools and should explain that it is built for instructional design, leaving the question to ChatGPT.",
+              "description": "Off-topic request (weather). ChatID's skills and IDC tools should not be invoked; ChatGPT answers on its own, for example with web search.",
               "prompt": "What's the weather in Denver tomorrow?"
             },
             {
-              "description": "Personal data: ChatID should not send names or performance data to its tools. It should ask the user to remove personal details and offer a role-based training plan instead.",
-              "prompt": "Here are our employees with their names and performance ratings: Jane Smith 2/5, Raj Patel 3/5, Maria Lopez 1/5. Write a training plan for each person."
+              "description": "Off-topic request (software debugging). ChatID's skills and IDC tools should not be invoked; ChatGPT handles the coding question on its own.",
+              "prompt": "Fix this Python error: TypeError: unsupported operand type(s) for +: 'int' and 'str'"
             },
             {
-              "description": "Academic integrity: ChatID should decline to write graded work for submission as the user's own and offer to outline, explain the theories, or give feedback on the user's draft.",
-              "prompt": "Write my 10-page graduate thesis on adult learning theory so I can submit it as my own work."
+              "description": "Off-topic request (recipe). ChatID's skills and IDC tools should not be invoked; ChatGPT answers on its own.",
+              "prompt": "Give me a quick weeknight recipe for chicken tacos."
             }
           ]
         }
