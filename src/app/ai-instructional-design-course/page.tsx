@@ -15,29 +15,24 @@ export const metadata: Metadata = generatePageMetadata({
 
 const aiScreenshots: CourseScreenshot[] = [
   {
-    src: "/course-screenshots/ai/learning-objectives.png",
-    alt: "Lesson 1 learning objectives screen in the AI and Instructional Design course",
-    caption: "Clear objectives open every lesson, so you always know what you'll be able to do by the end",
+    src: "/course-screenshots/ai/intro-video.png",
+    alt: "Course introduction video for AI and Instructional Design, ready to play in the course player",
+    caption: "A short welcome video introduces the course and shows you where AI fits into your design work",
   },
   {
-    src: "/course-screenshots/ai/overview-draft-decide-review.png",
-    alt: "Overview screen with the Draft, Decide and Review framework for working with AI",
-    caption: "A simple working rhythm runs through the course: let AI draft, keep the decisions that matter, and review everything before it reaches learners",
+    src: "/course-screenshots/ai/addie-phase-slides.png",
+    alt: "Narrated slide showing what AI handles and what you handle in the Design phase of ADDIE",
+    caption: "Narrated, image-rich slides show where AI helps in each ADDIE phase, and where your judgment needs to lead",
   },
   {
-    src: "/course-screenshots/ai/interactive-why-now.png",
-    alt: "Interactive accordion explaining what has changed to make AI useful for instructional designers",
-    caption: "Interactive screens let you explore each idea at your own pace",
+    src: "/course-screenshots/ai/kirkpatrick-levels.png",
+    alt: "Interactive slides showing how AI supports each of Kirkpatrick's four levels of evaluation",
+    caption: "Click through interactive slides to explore real applications, like using AI at each of Kirkpatrick's four levels",
   },
   {
-    src: "/course-screenshots/ai/ai-across-addie.png",
-    alt: "Slide showing what AI handles and what you handle in the Analysis phase of ADDIE",
-    caption: "See exactly where AI helps in each ADDIE phase, and where your judgment needs to lead",
-  },
-  {
-    src: "/course-screenshots/ai/practice-quiz.png",
-    alt: "Practice quiz question about the primary benefit AI offers instructional designers",
-    caption: "Practice quizzes after every lesson give you immediate feedback before you move on",
+    src: "/course-screenshots/ai/practice-quiz-feedback.png",
+    alt: "Practice quiz with a correct-answer message after putting Kirkpatrick's four levels in order",
+    caption: "Hands-on practice quizzes give you instant feedback before you move on",
   },
   {
     src: "/course-screenshots/addie/AI-ChatID.png",
@@ -50,9 +45,9 @@ const aiScreenshots: CourseScreenshot[] = [
     caption: "Six printable handouts give you the key ideas, prompts and checklists from each section",
   },
   {
-    src: "/course-screenshots/ai/course-conclusion.png",
-    alt: "Course conclusion lesson screen titled Bringing It All Together",
-    caption: "A conclusion lesson pulls everything together and sets you up for your next project",
+    src: "/course-screenshots/ai/conclusion-video.png",
+    alt: "Conclusion video slide reading Let AI draft. You decide. Always review.",
+    caption: "A closing video brings it all together with a simple rhythm you can carry into every project",
   },
   {
     src: "/course-screenshots/addie/community-forum-2.png",
@@ -70,7 +65,7 @@ const faqSchema = {
       name: "What is the AI and Instructional Design course?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "AI and Instructional Design is a practical, self-paced online course from Instructional Design Central. It shows instructional designers how to use AI in every phase of the ADDIE model, from analysis to evaluation, with real prompts, example scenarios and hands-on practice in ChatID. The course includes lesson handouts, practice quizzes, a final exam and a professional certificate.",
+        text: "AI and Instructional Design is a practical, self-paced online course from Instructional Design Central. It shows instructional designers how to use AI in every phase of the ADDIE model, from analysis to evaluation, with real prompts, example scenarios and hands-on practice in ChatID. The course includes videos, audio narration, lesson handouts, practice quizzes, a final exam and a professional certificate.",
       },
     },
     {
@@ -100,6 +95,16 @@ const courseFeatures = [
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+      </svg>
+    ),
+  },
+  {
+    title: "Videos and Audio Narration",
+    description:
+      "A welcome video and a closing video bookend the course, and audio narration guides you through the lessons, so you can listen along and learn the way that works best for you.",
+    icon: (
+      <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
       </svg>
     ),
   },

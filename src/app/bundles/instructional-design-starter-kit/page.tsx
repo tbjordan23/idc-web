@@ -243,15 +243,15 @@ const previewSlides: BundlePreviewSlide[] = [
     url: "instructionaldesigncentral.com/addie-model-course",
   },
   {
-    src: "/course-screenshots/ai/ai-across-addie.png",
-    alt: "AI and Instructional Design lesson slide showing what AI handles and what you handle in the Analysis phase",
-    caption: "AI and Instructional Design: see where AI helps in each ADDIE phase, and where your judgment needs to lead",
+    src: "/course-screenshots/ai/intro-video.png",
+    alt: "Course introduction video for AI and Instructional Design, ready to play in the course player",
+    caption: "AI and Instructional Design: a short welcome video and narrated lessons guide you through AI in every ADDIE phase",
     url: "instructionaldesigncentral.com/ai-instructional-design-course",
   },
   {
-    src: "/course-screenshots/ai/interactive-why-now.png",
-    alt: "Interactive accordion in the AI and Instructional Design course explaining what has changed with AI",
-    caption: "AI and Instructional Design: interactive lessons with real prompts and example scenarios",
+    src: "/course-screenshots/ai/kirkpatrick-levels.png",
+    alt: "Interactive slides showing how AI supports each of Kirkpatrick's four levels of evaluation",
+    caption: "AI and Instructional Design: interactive, image-rich lessons with real prompts and example scenarios",
     url: "instructionaldesigncentral.com/ai-instructional-design-course",
   },
   {
