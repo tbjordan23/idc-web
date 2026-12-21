@@ -98,7 +98,8 @@
               "prompt": "Give me a quick weeknight recipe for chicken tacos."
             }
           ]
-        }
+        },
+        "demo_recording_url": "https://www.dropbox.com/scl/fi/rgf2ikh5qh6v8dpqv4y8o/IDC-Demo-Video-Plugin.mov?rlkey=o76buzu420yquzkha5i7w1n4e&dl=0"
       },
       "publication": {
         "release_notes": "ChatID by IDC brings Instructional Design Central's instructional design assistant to ChatGPT. It drafts needs analyses, learning objectives, design documents, storyboards, and project and evaluation plans grounded in IDC's templates and proven instructional design frameworks, using a free, read-only, no-sign-in tool server."
