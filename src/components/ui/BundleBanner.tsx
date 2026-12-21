@@ -21,7 +21,7 @@ export default function BundleBanner() {
         </div>
         <div className="flex flex-col">
           <p className="text-sm font-medium leading-relaxed text-copy-muted">
-            Two certificate courses, 13 templates, and an AI-augmented ID white paper — $260 of value for $150.
+            Three certificate courses, 13 templates, and an AI-augmented ID white paper — $360 of value for $200.
           </p>
           <Link
             href="/bundles/instructional-design-starter-kit"

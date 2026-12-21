@@ -31,7 +31,7 @@ const featuredCourses = [
   {
     title: "The Complete Instructional Design Starter Kit",
     description:
-      "Both IDC courses, the 13-template kit, and the AI-augmented ID white paper — bundled together to save you $110.",
+      "All three IDC courses, the 13-template kit, and the AI-augmented ID white paper — bundled together to save you $160.",
     href: "/bundles/instructional-design-starter-kit",
     tag: "Bundle & Save",
     ctaLabel: "Buy Bundle",

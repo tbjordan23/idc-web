@@ -21,6 +21,7 @@ const navigation = {
       dropdown: [
         { label: "Instructional Design Foundations", href: "/instructional-design-course" },
         { label: "Mastering the ADDIE Model", href: "/addie-model-course" },
+        { label: "AI and Instructional Design", href: "/ai-instructional-design-course" },
         { label: "All Courses", href: "/instructional-design-courses" },
       ],
     },

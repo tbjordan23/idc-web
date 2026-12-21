@@ -8,14 +8,14 @@ import BundlePreviewCarousel, { type BundlePreviewSlide } from "@/components/ui/
 export const metadata: Metadata = generatePageMetadata({
   title: "The Complete Instructional Design Starter Kit",
   description:
-    "Get certified in ID Foundations and ADDIE, plus a 13-template kit and an AI-augmented ID white paper. IDC's complete instructional design bundle.",
+    "Get certified in ID Foundations, ADDIE, and AI and Instructional Design, plus a 13-template kit and an AI white paper. IDC's complete ID bundle.",
   path: "/bundles/instructional-design-starter-kit",
 })
 
 const BUNDLE_URL = "https://idcentral.thinkific.com/order?ct=6c1804c2-f85b-4ce2-8ccd-4d7328510d7a"
 
-const TOTAL_VALUE = 260
-const BUNDLE_PRICE = 150
+const TOTAL_VALUE = 360
+const BUNDLE_PRICE = 200
 const SAVINGS = TOTAL_VALUE - BUNDLE_PRICE
 const SAVINGS_PERCENT = Math.round((SAVINGS / TOTAL_VALUE) * 100)
 const CTA_LABEL = `Get the Bundle — $${BUNDLE_PRICE}`
@@ -54,6 +54,19 @@ const bundleItems = [
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+      </svg>
+    ),
+  },
+  {
+    title: "AI and Instructional Design Course and Certificate",
+    href: "/ai-instructional-design-course",
+    description:
+      "Seven lessons that show you how to use AI with confidence in every phase of ADDIE. You'll practice with real prompts and example scenarios in ChatID, learn where AI genuinely saves you time and where your judgment has to lead, and finish with a workflow you can bring into your next project. Includes six printable lesson handouts.",
+    outcome: "Certificate on completion.",
+    testimonial: null,
+    icon: (
+      <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75} aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456z" />
       </svg>
     ),
   },
@@ -229,11 +242,30 @@ const previewSlides: BundlePreviewSlide[] = [
     caption: "ADDIE Model: earn a certificate you can share on LinkedIn or include in your portfolio",
     url: "instructionaldesigncentral.com/addie-model-course",
   },
+  {
+    src: "/course-screenshots/ai/ai-across-addie.png",
+    alt: "AI and Instructional Design lesson slide showing what AI handles and what you handle in the Analysis phase",
+    caption: "AI and Instructional Design: see where AI helps in each ADDIE phase, and where your judgment needs to lead",
+    url: "instructionaldesigncentral.com/ai-instructional-design-course",
+  },
+  {
+    src: "/course-screenshots/ai/interactive-why-now.png",
+    alt: "Interactive accordion in the AI and Instructional Design course explaining what has changed with AI",
+    caption: "AI and Instructional Design: interactive lessons with real prompts and example scenarios",
+    url: "instructionaldesigncentral.com/ai-instructional-design-course",
+  },
+  {
+    src: "/course-screenshots/ai/lesson-handouts.png",
+    alt: "Two pages from the AI-Powered Design lesson handout",
+    caption: "AI and Instructional Design: six printable handouts with the key ideas, prompts and checklists from each section",
+    url: "instructionaldesigncentral.com/ai-instructional-design-course",
+  },
 ]
 
 const pricingRows = [
   { label: "ID Foundations Course and Certificate", value: "$100" },
   { label: "ADDIE Model Course and Certificate", value: "$100" },
+  { label: "AI and Instructional Design Course and Certificate", value: "$100" },
   { label: "Instructional Design Template Kit (13 templates)", value: "$60" },
   { label: "AI-Augmented ID White Paper", value: "Free" },
 ]
@@ -282,7 +314,7 @@ export default function InstructionalDesignStarterKit() {
               className="mt-2 font-extrabold tracking-tight text-heading"
               style={{ fontSize: "clamp(22px,3vw,34px)", letterSpacing: "-0.05rem" }}
             >
-              Four Resources, One Bundle
+              Five Resources, One Bundle
             </h2>
           </ScrollReveal>
           <div className="mt-10 grid gap-5 sm:grid-cols-2">
@@ -321,7 +353,7 @@ export default function InstructionalDesignStarterKit() {
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <p className="border-l-4 border-accent pl-6 text-lg font-medium leading-relaxed text-copy">
-              This bundle includes two certified courses on Instructional Design Foundations and the ADDIE Model, 13 robust templates, and a white paper on how to use AI with instructional design. Everything you need to design learning that actually works.
+              This bundle includes three certified courses on Instructional Design Foundations, the ADDIE Model, and AI and Instructional Design, 13 robust templates, and a white paper on how to use AI with instructional design. Everything you need to design learning that actually works.
             </p>
           </ScrollReveal>
         </div>
@@ -339,7 +371,7 @@ export default function InstructionalDesignStarterKit() {
               See What You&rsquo;ll Get
             </h2>
             <p className="mt-3 text-base font-medium leading-relaxed text-copy-muted">
-              A look inside the dashboard, the template kit, and both certification courses — everything in the bundle, ready the moment you enroll.
+              A look inside the dashboard, the template kit, and all three certification courses — everything in the bundle, ready the moment you enroll.
             </p>
           </ScrollReveal>
           <ScrollReveal delay={1}>

@@ -32,6 +32,15 @@ const courses = [
     imageAlt: "Professional learning the ADDIE model",
     tag: "ADDIE",
   },
+  {
+    title: "AI and Instructional Design",
+    description:
+      "Curious about AI but not sure where it fits in your work? This course shows you how to use AI with confidence in every phase of ADDIE, with real prompts, example scenarios and hands-on practice, so you can work faster while your judgment stays in charge.",
+    href: "/ai-instructional-design-course",
+    image: "/course-ai-instructional-design.png",
+    imageAlt: "Instructional designer working on a laptop with a storyboard on the desk",
+    tag: "AI",
+  },
 ]
 
 const instructorCredentials = [
@@ -83,7 +92,7 @@ const faqSchema = {
       name: "What instructional design courses are available at Instructional Design Central?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Instructional Design Central offers two professional online courses: Instructional Design Foundations — a beginner-friendly course covering core ID principles — and Mastering the ADDIE Model — a practical, project-based course for applying the ADDIE framework. Both courses include practical templates, AI tools, and professional certifications.",
+        text: "Instructional Design Central offers three professional online courses: Instructional Design Foundations, a beginner-friendly course covering core ID principles; Mastering the ADDIE Model, a practical, project-based course for applying the ADDIE framework; and AI and Instructional Design, a hands-on course on using AI in every phase of ADDIE. All three courses include practical templates, AI tools, and professional certifications.",
       },
     },
     {
@@ -99,7 +108,7 @@ const faqSchema = {
       name: "Do IDC courses come with a certificate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, both the Instructional Design Foundations course and the Mastering the ADDIE Model course include a professional certificate upon completion. These certificates demonstrate your instructional design knowledge and can be shared on professional profiles such as LinkedIn.",
+        text: "Yes, the Instructional Design Foundations, Mastering the ADDIE Model, and AI and Instructional Design courses each include a professional certificate upon completion. These certificates demonstrate your instructional design knowledge and can be shared on professional profiles such as LinkedIn.",
       },
     },
   ],
@@ -217,12 +226,12 @@ export default function CoursesPage() {
                 </h2>
                 <div className="mt-3 h-0.5 w-8 rounded bg-accent opacity-60" />
                 <p className="mt-4 text-base font-medium leading-relaxed text-copy-muted">
-                  Both courses above, the 13-template kit, and the AI-augmented ID white paper — bundled together so you get everything you need to start designing learning that works.
+                  All three courses above, the 13-template kit, and the AI-augmented ID white paper — bundled together so you get everything you need to start designing learning that works.
                 </p>
                 <div className="mt-4 flex items-center gap-3">
-                  <span className="text-2xl font-extrabold tracking-tight text-heading">$150</span>
-                  <span className="text-lg font-extrabold text-copy-muted line-through opacity-50">$260</span>
-                  <span className="rounded-full bg-[var(--accent-glow)] px-2.5 py-0.5 text-xs font-bold text-accent">Save $110</span>
+                  <span className="text-2xl font-extrabold tracking-tight text-heading">$200</span>
+                  <span className="text-lg font-extrabold text-copy-muted line-through opacity-50">$360</span>
+                  <span className="rounded-full bg-[var(--accent-glow)] px-2.5 py-0.5 text-xs font-bold text-accent">Save $160</span>
                 </div>
                 <Link
                   href="/bundles/instructional-design-starter-kit"
