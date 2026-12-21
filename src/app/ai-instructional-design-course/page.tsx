@@ -89,9 +89,9 @@ const faqSchema = {
 
 const courseFeatures = [
   {
-    title: "7 Lessons",
+    title: "6 Lessons",
     description:
-      "Seven focused lessons with 27 learning objectives that walk you through AI in every phase of ADDIE, from analysis to evaluation, plus a conclusion that pulls it all together.",
+      "Six focused lessons with 24 learning objectives that walk you through AI in every phase of ADDIE, from analysis to evaluation, plus a conclusion video that pulls it all together.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
@@ -259,18 +259,20 @@ const chapters = [
   },
   {
     number: "07",
-    title: "Course Conclusion",
+    title: "Conclusion and Final Exam",
     lessonStart: 25,
+    plain: true,
     lessons: [
-      "Review how AI supports each phase of ADDIE and which decisions stay with you.",
-      "Carry forward the principles for using AI responsibly in your design work.",
-      "Plan your next steps, then take the final exam to earn your certificate.",
+      "Watch the conclusion video for a recap of AI in every ADDIE phase and the habits to carry into your next project.",
+      "Take the final exam and score 85% or higher to earn your certificate.",
+      "Share your thoughts in a short course survey.",
     ],
   },
 ]
 
 const courseBenefits = [
-  { label: "7 Lessons" },
+  { label: "6 Lessons" },
+  { label: "Videos and Audio Narration" },
   { label: "6 Practice Quizzes" },
   { label: "ChatID AI Assistant" },
   { label: "6 Lesson Handouts" },
@@ -465,9 +467,13 @@ export default function AIInstructionalDesignCourse() {
                               </svg>
                             </span>
                             <span className="text-sm font-medium leading-relaxed text-copy-muted">
-                              <span className="font-bold text-copy-muted">
-                                Objective {chapter.lessonStart + li}:
-                              </span>{" "}
+                              {!("plain" in chapter && chapter.plain) && (
+                                <>
+                                  <span className="font-bold text-copy-muted">
+                                    Objective {chapter.lessonStart + li}:
+                                  </span>{" "}
+                                </>
+                              )}
                               {lesson}
                             </span>
                           </li>

@@ -61,7 +61,7 @@ const bundleItems = [
     title: "AI and Instructional Design Course and Certificate",
     href: "/ai-instructional-design-course",
     description:
-      "Seven lessons that show you how to use AI with confidence in every phase of ADDIE. You'll practice with real prompts and example scenarios in ChatID, learn where AI genuinely saves you time and where your judgment has to lead, and finish with a workflow you can bring into your next project. Includes six printable lesson handouts.",
+      "Six lessons that show you how to use AI with confidence in every phase of ADDIE, with videos and audio narration along the way. You'll practice with real prompts and example scenarios in ChatID, learn where AI genuinely saves you time and where your judgment has to lead, and finish with a workflow you can bring into your next project. Includes six printable lesson handouts.",
     outcome: "Certificate on completion.",
     testimonial: null,
     icon: (
