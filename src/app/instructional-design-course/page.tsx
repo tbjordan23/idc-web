@@ -78,9 +78,9 @@ const foundationsScreenshots: CourseScreenshot[] = [
     caption: "A built-in community keeps you connected — post questions, share ideas, and learn alongside other ID professionals",
   },
   {
-    src: "/course-screenshots/foundations/course-management-2.png",
-    alt: "Learner dashboard showing enrolled courses, progress tracking, and certificate downloads",
-    caption: "Your personal dashboard puts everything in one place — track progress across all your courses and download your certificate when you're done",
+    src: "/course-screenshots/learner-hub-home.png",
+    alt: "Thinkific learner home page with Continue learning, course progress and suggested learning goals",
+    caption: "Your learner home keeps every course in one place, so you can track your progress and pick up right where you left off",
   },
   {
     src: "/course-screenshots/foundations/activity-slide.png",

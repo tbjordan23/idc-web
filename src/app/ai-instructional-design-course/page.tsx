@@ -54,6 +54,11 @@ const aiScreenshots: CourseScreenshot[] = [
     alt: "IDC online community Feed page with recent discussion posts",
     caption: "A built-in community keeps you connected with other designers who are learning to work with AI too",
   },
+  {
+    src: "/course-screenshots/learner-hub-home.png",
+    alt: "Thinkific learner home page with Continue learning, course progress and suggested learning goals",
+    caption: "Your learner home keeps every course in one place, so you can track your progress and pick up right where you left off",
+  },
 ]
 
 const faqSchema = {
