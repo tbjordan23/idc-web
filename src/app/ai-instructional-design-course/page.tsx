@@ -31,7 +31,7 @@ const aiScreenshots: CourseScreenshot[] = [
   },
   {
     src: "/course-screenshots/ai/practice-quiz-question.png",
-    alt: "Practice quiz question asking which evaluation tasks are good candidates for AI assistance, with four answer choices",
+    alt: "Practice quiz question asking which evaluation tasks are good candidates for AI assistance, with two of four answers selected",
     caption: "Hands-on practice quizzes give you instant feedback before you move on",
   },
   {
