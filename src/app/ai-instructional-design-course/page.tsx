@@ -59,6 +59,11 @@ const aiScreenshots: CourseScreenshot[] = [
     alt: "Thinkific learner home page showing courses in progress, more IDC courses, suggested learning goals and community highlights",
     caption: "Your learner home keeps every course in one place, so you can track your progress and pick up right where you left off",
   },
+  {
+    src: "/course-screenshots/ai/certificate.png",
+    alt: "Certificate of Completion for AI and Instructional Design",
+    caption: "Earn a professional certificate you can share on LinkedIn or include in your portfolio",
+  },
 ]
 
 const faqSchema = {
