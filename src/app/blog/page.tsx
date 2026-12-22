@@ -14,6 +14,16 @@ export const metadata: Metadata = generatePageMetadata({
 
 const allPosts: BlogPost[] = [
   {
+    title: "Is That AI Draft Ready for Your Learners? How to Review AI-Generated Course Content",
+    description:
+      "AI can draft a lesson in seconds, but it can’t tell you whether that lesson is right. Here is a practical routine for reviewing AI-generated content before it reaches your learners.",
+    href: "/post/reviewing-ai-generated-course-content",
+    tag: "AI",
+    tags: ["Instructional Design", "eLearning"],
+    date: "Dec 22, 2026",
+    readTime: "7 min",
+  },
+  {
     title: "Is Your eLearning Accessible? What to Do Before the April 2027 Deadline",
     description:
       "The ADA web accessibility deadlines moved back a year, but the work didn’t go away. Here is where instructional designers can start, from alt text and captions to building accessibility into the storyboard.",
