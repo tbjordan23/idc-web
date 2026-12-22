@@ -30,8 +30,8 @@ const aiScreenshots: CourseScreenshot[] = [
     caption: "Click through interactive slides to explore real applications, like using AI at each of Kirkpatrick's four levels",
   },
   {
-    src: "/course-screenshots/ai/practice-quiz-feedback.png",
-    alt: "Practice quiz with a correct-answer message after putting Kirkpatrick's four levels in order",
+    src: "/course-screenshots/ai/practice-quiz-question.png",
+    alt: "Practice quiz question asking which evaluation tasks are good candidates for AI assistance, with four answer choices",
     caption: "Hands-on practice quizzes give you instant feedback before you move on",
   },
   {
