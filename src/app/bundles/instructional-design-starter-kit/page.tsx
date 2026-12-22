@@ -105,10 +105,10 @@ const bundleItems = [
 
 const previewSlides: BundlePreviewSlide[] = [
   {
-    src: "/images/dashboard-large.png",
-    alt: "Preview of the IDC dashboard showing the four items in the Instructional Design Starter Kit bundle: the ADDIE Model course, Instructional Design Foundations course, Instructional Design Template Kit, and AI-Augmented Instructional Design course",
-    caption: "Your dashboard — every course, template, and resource in the bundle, ready the moment you enroll",
-    url: "instructionaldesigncentral.com/dashboard",
+    src: "/course-screenshots/learner-hub-home.png",
+    alt: "Thinkific learner home page showing courses in progress, more IDC courses, suggested learning goals and community highlights",
+    caption: "Your learner home keeps every course in one place, so you can track your progress and pick up right where you left off",
+    url: "instructionaldesigncentral.com/courses",
   },
   {
     src: "/images/templates-large.png",
