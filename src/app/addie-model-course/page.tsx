@@ -61,7 +61,7 @@ const addieScreenshots: CourseScreenshot[] = [
   },
   {
     src: "/course-screenshots/learner-hub-home.png",
-    alt: "Thinkific learner home page with Continue learning, course progress and suggested learning goals",
+    alt: "Thinkific learner home page showing courses in progress, more IDC courses, suggested learning goals and community highlights",
     caption: "Your learner home keeps every course in one place, so you can track your progress and pick up right where you left off",
   },
   {
