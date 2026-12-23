@@ -80,7 +80,7 @@ const faqSchema = {
       name: "What is the Mastering the ADDIE Model course?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Mastering the ADDIE Model is a practical, project-based online course offered by Instructional Design Central. It walks instructional designers step-by-step through the ADDIE framework — Analysis, Design, Development, Implementation, and Evaluation — giving learners the skills to design and build effective courses. The course includes a professional certificate upon completion.",
+        text: "Mastering the ADDIE Model is a practical, project-based online course offered by Instructional Design Central. It walks instructional designers step-by-step through the ADDIE framework — Analysis, Design, Development, Implementation, and Evaluation — giving learners the skills to design and build effective courses. The course includes video lessons, audio narration, practice quizzes, templates, lesson handouts, a final exam and a professional certificate.",
       },
     },
     {
@@ -114,9 +114,9 @@ const courseFeatures = [
     ),
   },
   {
-    title: "Videos",
+    title: "Videos and Audio Narration",
     description:
-      "Travis Jordan walks you through each ADDIE phase in real video lessons — showing you how the framework applies to actual design decisions, not just theory.",
+      "Travis Jordan walks you through each ADDIE phase in real video lessons that show how the framework applies to actual design decisions, and audio narration guides you through every lesson, so you can listen along and learn the way that works best for you.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -298,6 +298,7 @@ const chapters = [
 
 const courseBenefits = [
   { label: "6 Lessons" },
+  { label: "Videos and Audio Narration" },
   { label: "6 Quizzes" },
   { label: "ChatGPT AI Agent" },
   { label: "10 Templates" },
