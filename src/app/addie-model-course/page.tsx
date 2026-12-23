@@ -116,7 +116,7 @@ const courseFeatures = [
   {
     title: "Videos and Audio Narration",
     description:
-      "Travis Jordan walks you through each ADDIE phase in real video lessons that show how the framework applies to actual design decisions, and audio narration guides you through every lesson, so you can listen along and learn the way that works best for you.",
+      "Video lessons show how each ADDIE phase applies to real design decisions, and audio narration guides you through every lesson, so you can listen along and learn the way that works best for you.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
