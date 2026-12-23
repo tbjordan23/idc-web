@@ -25,7 +25,7 @@ const bundleItems = [
     title: "Instructional Design Foundations Course and Certificate",
     href: "/instructional-design-course",
     description:
-      "11 lessons applying core ID principles to real-world scenarios, not just theory. You'll walk through the full instructional design process — from identifying a performance gap to building and evaluating a solution — using workplace scenarios instead of hypotheticals. Includes premium templates you can put to use right away.",
+      "11 lessons applying core ID principles to real-world scenarios, not just theory. You'll walk through the full instructional design process — from identifying a performance gap to building and evaluating a solution — using workplace scenarios instead of hypotheticals. Includes premium templates you can put to use right away. Video lessons and audio narration guide you through every lesson.",
     outcome: "Certificate on completion.",
     testimonial: {
       quote:

@@ -22,7 +22,7 @@ const faqSchema = {
       name: "What is the Instructional Design Foundations course?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Instructional Design Foundations is a beginner-friendly online course offered by Instructional Design Central that teaches the core principles, language, and practices of instructional design. It is designed for aspiring instructional designers, transitioning teachers, and curriculum designers who want to build a strong foundation and start creating effective learning experiences.",
+        text: "Instructional Design Foundations is a beginner-friendly online course offered by Instructional Design Central that teaches the core principles, language, and practices of instructional design. It is designed for aspiring instructional designers, transitioning teachers, and curriculum designers who want to build a strong foundation and start creating effective learning experiences. The course includes video lessons, audio narration, practice quizzes, challenge activities, templates, lesson handouts, a final exam and a professional certificate.",
       },
     },
     {
@@ -101,9 +101,9 @@ const courseFeatures = [
     ),
   },
   {
-    title: "Videos",
+    title: "Videos and Audio Narration",
     description:
-      "Learn from Travis Jordan, Founder of IDC, through engaging video lessons that feel like a real conversation — demonstrating key ID principles the way he'd actually use them.",
+      "Video lessons show how key instructional design principles apply to real design work, and audio narration guides you through every lesson, so you can listen along and learn the way that works best for you.",
     icon: (
       <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.75}>
         <path strokeLinecap="round" strokeLinejoin="round" d="M15 10l4.553-2.069A1 1 0 0121 8.87v6.26a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
@@ -259,6 +259,7 @@ const chapters = [
 
 const courseBenefits = [
   { label: "11 Lessons" },
+  { label: "Videos and Audio Narration" },
   { label: "4 Quizzes" },
   { label: "5 Templates" },
   { label: "Discussion Groups" },
