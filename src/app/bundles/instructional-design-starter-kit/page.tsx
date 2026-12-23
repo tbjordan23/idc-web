@@ -43,7 +43,7 @@ const bundleItems = [
     title: "ADDIE Model Course and Certificate",
     href: "/addie-model-course",
     description:
-      "Breaks ADDIE into practical steps for both traditional and agile environments, from analyzing learner needs to evaluating real-world impact. You'll move phase by phase — Analysis, Design, Development, Implementation, Evaluation — building the habits and artifacts that hold up on a real project, whether your team runs waterfall or sprints.",
+      "Breaks ADDIE into practical steps for both traditional and agile environments, from analyzing learner needs to evaluating real-world impact. You'll move phase by phase — Analysis, Design, Development, Implementation, Evaluation — building the habits and artifacts that hold up on a real project, whether your team runs waterfall or sprints. Video lessons and audio narration guide you through every phase.",
     outcome: "Certificate on completion.",
     testimonial: {
       quote:
