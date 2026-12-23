@@ -43,11 +43,6 @@ const foundationsScreenshots: CourseScreenshot[] = [
     caption: "Clean, distraction-free lesson layout with full course navigation in the sidebar",
   },
   {
-    src: "/course-screenshots/foundations/learning-theory-lesson.png",
-    alt: "Learning Theory lesson showing an embedded video with the course title card",
-    caption: "Clean, instructive illustrations with built-in learner interaction",
-  },
-  {
     src: "/course-screenshots/foundations/learning-theories-venn.png",
     alt: "Common Learning Theories Venn diagram showing Behaviorism, Cognitivism, and Constructivism",
     caption: "Downloadable lessons with rich visual content and illustrations",
@@ -56,11 +51,6 @@ const foundationsScreenshots: CourseScreenshot[] = [
     src: "/course-screenshots/foundations/knowledge-check.png",
     alt: "Chapter practice quiz showing a learning theory question with answer choices",
     caption: "Lesson quizzes give you immediate feedback so you know exactly where you stand",
-  },
-  {
-    src: "/course-screenshots/foundations/overview-addie-video.png",
-    alt: "Video lesson overview inside the Foundations course",
-    caption: "Video lessons walk you through each concept clearly — see exactly how it applies before diving in",
   },
   {
     src: "/course-screenshots/foundations/id-history-timeline.png",
