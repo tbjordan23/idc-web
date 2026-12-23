@@ -123,12 +123,6 @@ const previewSlides: BundlePreviewSlide[] = [
     url: "instructionaldesigncentral.com/instructional-design-course",
   },
   {
-    src: "/course-screenshots/foundations/learning-theory-lesson.png",
-    alt: "Learning Theory lesson showing an embedded video with the course title card",
-    caption: "ID Foundations: clean, instructive illustrations with built-in learner interaction",
-    url: "instructionaldesigncentral.com/instructional-design-course",
-  },
-  {
     src: "/course-screenshots/foundations/learning-theories-venn.png",
     alt: "Common Learning Theories Venn diagram showing Behaviorism, Cognitivism, and Constructivism",
     caption: "ID Foundations: downloadable lessons with rich visual content and illustrations",
