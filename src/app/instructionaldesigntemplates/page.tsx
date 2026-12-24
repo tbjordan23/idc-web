@@ -54,14 +54,14 @@ const faqSchema = {
 }
 
 const templates = [
-  { name: "ADDIE Template", description: "A structured, phase-by-phase template for applying the ADDIE framework to any training or course project." },
-  { name: "The Learning Circle Kit™", description: "IDC's proprietary framework for building collaborative, community-based learning experiences." },
+  { name: "ADDIE Template", description: "A structured, phase-by-phase template for applying the ADDIE framework to any training or course project, with an AI use plan and an AI content review checklist built in." },
+  { name: "The Learning Circle Kit™", description: "IDC&rsquo;s learning strategy framework for targeting, creating, and launching a learning program, with ready-made slides to present it to stakeholders." },
   { name: "Instructional Design Document Template", description: "Capture your full design plan — objectives, strategies, content outline, and assessments — in one polished document." },
   { name: "Needs Analysis Template", description: "Systematically identify performance gaps, root causes, and the learning solutions that will actually move the needle." },
   { name: "Training Plan Template", description: "Map out your full training initiative — timelines, deliverables, audience, and rollout strategy — all in one place." },
   { name: "The Learning Design Canvas™", description: "IDC's one-page visual planning tool for designing learning experiences with speed and clarity." },
-  { name: "LMS Evaluation Tool", description: "Objectively compare and score learning management systems so you can confidently recommend the right platform." },
-  { name: "eLearning Evaluation Tool", description: "Assess the quality, effectiveness, and design of eLearning courses against key instructional criteria." },
+  { name: "LMS Evaluation Tool", description: "Compare and score up to three learning management systems, including AI features and data privacy, so you can confidently recommend the right platform." },
+  { name: "eLearning Evaluation Tool", description: "Compare up to three eLearning authoring tools side by side against the same requirements, including AI features and data privacy, before you commit." },
   { name: "Course Roadmap Template", description: "Visualize your full course structure — modules, lessons, and sequence — before a single piece of content is built." },
   { name: "Course Evaluation Plan Template", description: "Plan how you&rsquo;ll measure course effectiveness across all four levels — from learner reaction to business impact." },
   { name: "Storyboard Template", description: "Map out screen-by-screen interactions, narration, and media in a format your development team can actually use." },
@@ -95,7 +95,7 @@ const kitIncludes = [
   { label: "Word, PPT, PDF Format" },
   { label: "Instant Download" },
   { label: "Unlimited Licensing" },
-  { label: "Industry Standard Design" },
+  { label: "AI Planning Built In" },
   { label: "Professionally Polished" },
 ]
 
@@ -208,7 +208,7 @@ export default function TemplatesPage() {
               All 13 Templates Included
             </h2>
             <p className="mt-4 text-base font-medium leading-relaxed text-copy-muted">
-              One kit, every phase covered. Here&rsquo;s exactly what you&rsquo;re getting.
+              One kit, every phase covered, now with AI planning built in. Here&rsquo;s exactly what you&rsquo;re getting.
             </p>
           </ScrollReveal>
 
