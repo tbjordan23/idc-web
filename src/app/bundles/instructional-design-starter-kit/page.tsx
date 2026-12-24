@@ -111,8 +111,8 @@ const previewSlides: BundlePreviewSlide[] = [
     url: "instructionaldesigncentral.com/courses",
   },
   {
-    src: "/images/templates-large.png",
-    alt: "Preview of all 13 instructional design templates included in the kit — including the ADDIE Template, Needs Analysis, Storyboard, Learning Design Canvas, and more",
+    src: "/templates/preview/template-kit-overview.jpg",
+    alt: "Covers of the instructional design templates in the kit, with the Learning Design Canvas and Course Roadmap",
     caption: "All 13 templates — delivered instantly in Word, PowerPoint, and PDF formats",
     url: "instructionaldesigncentral.com/instructionaldesigntemplates",
   },

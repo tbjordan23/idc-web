@@ -12,9 +12,10 @@ export interface BundlePreviewSlide {
 
 interface Props {
   slides: BundlePreviewSlide[]
+  label?: string
 }
 
-export default function BundlePreviewCarousel({ slides }: Props) {
+export default function BundlePreviewCarousel({ slides, label = "Preview of everything included in the bundle" }: Props) {
   const [current, setCurrent] = useState(0)
   const [paused, setPaused] = useState(false)
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null)
@@ -48,7 +49,7 @@ export default function BundlePreviewCarousel({ slides }: Props) {
       onMouseLeave={() => setPaused(false)}
       role="region"
       aria-roledescription="carousel"
-      aria-label="Preview of everything included in the bundle"
+      aria-label={label}
     >
       {/* Fake browser frame */}
       <div className="mx-auto max-w-2xl overflow-hidden rounded-card border border-edge shadow-[0_8px_40px_-8px_rgba(0,0,0,0.18)]">

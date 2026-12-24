@@ -4,7 +4,7 @@ import Hero from "@/components/ui/Hero"
 import ScrollReveal from "@/components/ui/ScrollReveal"
 import BundleBanner from "@/components/ui/BundleBanner"
 import Link from "next/link"
-import Image from "next/image"
+import BundlePreviewCarousel, { type BundlePreviewSlide } from "@/components/ui/BundlePreviewCarousel"
 
 export const metadata: Metadata = generatePageMetadata({
   title: "Instructional Design Templates",
@@ -97,6 +97,24 @@ const kitIncludes = [
   { label: "Unlimited Licensing" },
   { label: "Industry Standard Design" },
   { label: "Professionally Polished" },
+]
+
+const P = "/templates/preview"
+const previewSlides: BundlePreviewSlide[] = [
+  { src: `${P}/template-kit-overview.jpg`, url: "IDC-TEMPLATE-LIBRARY-KIT.zip", alt: "Covers of the instructional design templates in the kit, with the Learning Design Canvas and Course Roadmap", caption: "All 13 templates in one download, in Word, PowerPoint, and PDF" },
+  { src: `${P}/addie-template.jpg`, url: "ADDIE-Template-IDC.docx", alt: "ADDIE template cover and the Analysis phase page", caption: "ADDIE Template: work through every phase, with an AI use plan and review checklist built in" },
+  { src: `${P}/needs-analysis.jpg`, url: "Needs-Analysis-IDC.docx", alt: "Needs Analysis template cover and project resources page", caption: "Needs Analysis: find the real performance gap, and check whether training is the right fix" },
+  { src: `${P}/instructional-design-document.jpg`, url: "Instructional-Design-Document-IDC.docx", alt: "Instructional Design Document cover and needs assessment page", caption: "Instructional Design Document: your full design plan in one polished document" },
+  { src: `${P}/storyboard.jpg`, url: "Instructional-Design-Storyboard-IDC.docx", alt: "Storyboard template cover and storyboard page", caption: "Storyboard: narration, on-screen text, interactions, and AI-made media for every screen" },
+  { src: `${P}/training-plan.jpg`, url: "Training-Plan-IDC.docx", alt: "Training Plan template cover and course overview page", caption: "Training Plan: audience, lesson plan, schedule, and how you'll measure success" },
+  { src: `${P}/project-plan.jpg`, url: "Project-Plan-IDC.docx", alt: "Project Plan template cover and project summary page", caption: "Project Plan: scope, budget, milestones, risks, and sign-off in one view" },
+  { src: `${P}/evaluation-plan.jpg`, url: "Evaluation-Plan-IDC.docx", alt: "Course Evaluation Plan cover and project resources page", caption: "Course Evaluation Plan: measure impact across all four Kirkpatrick levels" },
+  { src: `${P}/job-aid.jpg`, url: "Job-Aid-IDC.docx", alt: "Job Aid template cover and step-by-step format page", caption: "Job Aid: step-by-step, checklist, decision flow, and AI prompt card formats" },
+  { src: `${P}/lms-evaluation.jpg`, url: "LMS-Evaluation-IDC.docx", alt: "LMS Evaluation template cover and requirements table", caption: "LMS Evaluation: score up to three platforms against the same requirements" },
+  { src: `${P}/elearning-evaluation.jpg`, url: "eLearning-Evaluation-IDC.docx", alt: "eLearning Tool Evaluation cover and requirements table", caption: "eLearning Tool Evaluation: compare authoring tools side by side before you buy" },
+  { src: `${P}/learning-design-canvas.jpg`, url: "The-Learning-Design-Canvas.pptx", alt: "The Learning Design Canvas one-page planning template", caption: "The Learning Design Canvas: plan a learning experience on a single page" },
+  { src: `${P}/course-roadmap.jpg`, url: "Course-Roadmap-Kit.pptx", alt: "Course Roadmap slide with a quarterly timeline", caption: "Course Roadmap Kit: show stakeholders where your course is headed" },
+  { src: `${P}/learning-circle-kit.jpg`, url: "The-Learning-Circle-Template-Kit.pptx", alt: "The Learning Circle Framework diagram with Target, Create, and Launch phases", caption: "The Learning Circle Kit: target, create, and launch your learning strategy" },
 ]
 
 const BUY_URL = "https://idcentral.thinkific.com/enroll/3772688?price_id=4729577"
@@ -231,19 +249,9 @@ export default function TemplatesPage() {
             </p>
           </ScrollReveal>
           <ScrollReveal delay={1}>
-            <div className="mt-8 overflow-hidden rounded-card border border-edge shadow-[0_8px_40px_-8px_rgba(0,0,0,0.18)]">
-              <Image
-                src="/templates/template-demo.png"
-                alt="Preview of all 13 instructional design templates included in the kit — including the ADDIE Template, Needs Analysis, Storyboard, Learning Design Canvas, and more"
-                width={1200}
-                height={1600}
-                className="w-full"
-                sizes="(max-width: 768px) 100vw, 896px"
-              />
+            <div className="mt-8">
+              <BundlePreviewCarousel slides={previewSlides} label="Preview of the templates included in the kit" />
             </div>
-            <p className="mt-3 text-center text-sm font-medium text-copy-muted">
-              All 13 templates — delivered instantly in Word, PowerPoint, and PDF formats
-            </p>
           </ScrollReveal>
         </div>
       </section>
